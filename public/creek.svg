@@ -1,0 +1,127 @@
+<svg viewBox="0 0 860 240" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+ <defs>
+  <linearGradient id="sky" x2="0" y2="1">
+   <stop stop-color="#ffceb0"/><stop offset=".7" stop-color="#ffecd0"/><stop offset="1" stop-color="#fff4df"/>
+  </linearGradient>
+  <linearGradient id="water" x2="0" y2="1">
+   <stop stop-color="#ffb78c"/><stop offset="1" stop-color="#ffddbd"/>
+  </linearGradient>
+  <linearGradient id="sun" x2="0" y2="1">
+   <stop stop-color="#fff8dd"/><stop offset="1" stop-color="#fff1c8"/>
+  </linearGradient>
+  <linearGradient id="city" x2="0" y2="1">
+   <stop stop-color="#dd6042"/><stop offset="1" stop-color="#ff9d65"/>
+  </linearGradient>
+  <linearGradient id="fade">
+   <stop stop-color="#fff1e5"/><stop offset=".42" stop-color="#fff1e5" stop-opacity="0"/>
+  </linearGradient>
+  <pattern id="rows" width="5" height="4" patternUnits="userSpaceOnUse">
+   <path stroke="#ffdb9e" stroke-opacity=".48" stroke-width="1.35" d="M0 0h5"/>
+  </pattern>
+  <pattern id="windows" width="5" height="6" patternUnits="userSpaceOnUse">
+   <rect fill="#ffdcac" opacity=".46" width="2.2" height="3"/>
+  </pattern>
+  <g id="tower">
+    <path d="M0 0h8v5h7v6h4v84H-5V12h2V5h3z"/>
+    <path d="M0 5h5v86H0zm8 8h7v80H8z" fill="url(#rows)"/>
+    <path d="M-5 13h3v80h-3z" fill="#b84230" opacity=".28"/>
+  </g>
+  <g id="block">
+    <path d="M0 0h28v4h6v66H0z"/><path d="M4 5h21v56H4z" fill="url(#windows)"/>
+    <path d="M28 4h5v60h-5z" fill="#86342c" opacity=".14"/>
+  </g>
+  <path id="frond" d="M0 0Q7-22 31-21Q51-19 61-1L48-9l5 6-11-8 3 5-13-8 3 5-10-5 2 5-7-4 2 4-7-2 1 3-6-1 1 2z"/>
+  <g id="palm">
+    <path d="M-1 0C-12 45-5 96 9 145H21C1 93-8 45 2 0Z"/>
+    <use xlink:href="#frond" transform="rotate(-17) scale(.94)"/>
+    <use xlink:href="#frond" transform="rotate(17)"/>
+    <use xlink:href="#frond" transform="rotate(55) scale(.87)"/>
+    <use xlink:href="#frond" transform="rotate(90) scale(.66)"/>
+    <use xlink:href="#frond" transform="scale(-1 1) rotate(10)"/>
+    <use xlink:href="#frond" transform="scale(-.88 .93) rotate(43)"/>
+    <use xlink:href="#frond" transform="scale(-.65 .8) rotate(79)"/>
+    <use xlink:href="#frond" transform="scale(-1 1) rotate(-26) scale(.78)"/>
+    <use xlink:href="#frond" transform="rotate(-55) scale(.69)"/>
+  </g>
+  <path id="gull" d="M0 0q7-2 11 4 4-8 12-7-8 1-12 10Q7 1 0 0"/>
+  <g id="skyline">
+    <path d="M68 205v-22h60v-8h12v-9h9v-22h15v15h7v-28h21v28h13v-10h19v-25h10v-13l3-10 4 11v20h13v14h15v-27h21v14h8V96h16v34h8v-8h8v-14h11v18h12V79l9-9 7 13v49h12v-19h15v20h17v-9h6V93h10V73l5 11v26h15V88l8-7 7 8v38h21V91h10v21h21V98h9V75l12-12v44h16v13h6V80h9v27h13V90h15v20h9v14h14v-17h18V85l13-14v41h6v43h29v-23h11v-17h12v23h9v-38h16v22h11V93h6l6-9v68h9v-35h22v-13h25v16h17v-12h18v49h32v48Z"/>
+  </g>
+ </defs>
+ <path fill="url(#sky)" d="M0 0h860v240H0z"/>
+ <circle cx="535" cy="118" r="84" fill="url(#sun)"/>
+ <g fill="#fffae7" opacity=".66">
+  <path d="M122 87q48-6 78-5 16-13 36-4 12-6 21 3l61 5zm511-44q39-4 55-4 9-13 25-5 23-19 44 1 14-5 26 4l41 4zm-318 8q22-6 42-5 16-14 32-4 8-3 17 3l44 6z"/>
+  <path d="M541 82l114-3 26 3zm135-27 114-3 37 3zm-455 43 124-3 47 3z"/>
+ </g>
+ <g fill="#ad4c39">
+  <use xlink:href="#gull" transform="translate(319 68) scale(.7) rotate(-10)"/>
+  <use xlink:href="#gull" transform="translate(283 52) scale(.97) rotate(11)"/>
+  <use xlink:href="#gull" transform="translate(264 71) scale(.57)"/>
+  <use xlink:href="#gull" transform="translate(605 45) scale(.57)"/>
+  <use xlink:href="#gull" transform="translate(622 35) scale(.39)"/>
+ </g>
+ <use xlink:href="#skyline" fill="#ffc497" opacity=".8"/>
+ <g fill="#ffa976">
+  <use xlink:href="#tower" x="270" y="126"/><use xlink:href="#tower" x="327" y="118"/>
+  <use xlink:href="#tower" x="381" y="97"/><use xlink:href="#tower" x="496" y="112"/>
+  <use xlink:href="#tower" x="540" y="123"/><use xlink:href="#tower" x="620" y="95"/>
+  <use xlink:href="#tower" x="701" y="121"/><use xlink:href="#tower" x="763" y="88"/>
+ </g>
+ <!-- The stepped silhouette of the Burj Khalifa -->
+ <path id="burj" fill="url(#city)" d="M433 196v-31h4v-28h4v-18h3V98h4V82h3V64h3V49h2V35h2V15l1-9 1 12v22h2v19h2v18h3v14h3v17h3v19h4v24h5v45Z"/>
+ <path d="M457 44h2v132h-2zm-8 41h2v78h-2zm15 0h2v89h-2zm8 46h3v45h-3z" fill="#ffdd95"/>
+ <path d="M460 50v140h-5V70h-1v90h-4v-56h-4v24h-5v46h-4v20h46v-36h-6v-28h-6v-19h-4V96h-4V76z" fill="url(#rows)"/>
+ <path d="M460 56v114h2V63zm9 40v87h3v-73zm9 56v35h4v-33z" fill="#c55039"/>
+ <g fill="#ee8458">
+  <use xlink:href="#tower" x="297" y="109"/>
+  <use xlink:href="#tower" x="407" y="123"/>
+  <use xlink:href="#tower" x="574" y="100"/>
+  <use xlink:href="#tower" x="724" y="128"/>
+  <path d="M360 182V84l13 8 5 19v71zm-25 0v-78l5-15 11-9v102z"/>
+  <path d="M341 101l7-10v74h-8zm23-8 7 6v79h-7z" fill="url(#windows)"/>
+  <path d="M516 170V94l8-13 7 11v78zM598 166V82l10-19 7 26v77Z"/>
+  <path d="M519 101h9v65h-9zm82-11h9v72h-9z" fill="url(#rows)"/>
+ </g>
+ <!-- Sail hotel -->
+ <path fill="#fff1ce" stroke="#eb7549" stroke-width="3" d="M659 75q42 38 33 107h-51Z"/>
+ <path fill="#f18454" d="M658 73q27 46 25 110h-34zm-38 11h44v4h-44z"/>
+ <path d="M658 72v107h22q1-48-22-107" fill="url(#rows)"/>
+ <path stroke="#da6349" stroke-width="2" fill="none" d="M657 52l-17 133m17-114q37 29 37 112m-43-39h41m-38-24h32m-28-22h16"/>
+ <g fill="#e56b43">
+  <use xlink:href="#block" x="178" y="166"/><use xlink:href="#block" x="211" y="155"/>
+  <use xlink:href="#block" x="269" y="156"/><use xlink:href="#block" x="314" y="137"/>
+  <use xlink:href="#block" x="368" y="151"/><use xlink:href="#block" x="415" y="162"/>
+  <use xlink:href="#block" x="478" y="151"/><use xlink:href="#block" x="525" y="130"/>
+  <use xlink:href="#block" x="557" y="161"/><use xlink:href="#block" x="604" y="138"/>
+  <use xlink:href="#block" x="693" y="160"/>
+ </g>
+ <path fill="#bf4b36" d="M85 202q100-31 167-19v-8h22v7h38v-6h19v8h17v-17h18v15h25v-9h23v12h55v-7h24v4h16v-9h60v12h19v-9h13v11h58v-10h39v-10h23v14h9v-27h62v-30h68v88H85Z"/>
+ <g fill="#b54832">
+  <use xlink:href="#palm" transform="translate(226 153) scale(.32)"/>
+  <use xlink:href="#palm" transform="translate(256 161) scale(.2)"/>
+  <use xlink:href="#palm" transform="translate(393 165) scale(.2)"/>
+  <use xlink:href="#palm" transform="translate(513 152) scale(.26)"/>
+  <use xlink:href="#palm" transform="translate(664 163) scale(.21)"/>
+  <use xlink:href="#palm" transform="translate(681 166) scale(.19)"/>
+ </g>
+ <path fill="url(#water)" d="M0 191h860v49H0z"/>
+ <path fill="#e96942" opacity=".52" d="M259 191h340l-96 3 35 4-73-1 13 3-87-6-87 2zm341 1h200l-47 29-55-10 34-5-66-3 33-4zm-442 13 151-3-33 6 55 2-120 10z"/>
+ <path fill="#fff4c9" d="M513 195h68l-47 3 62 3-98 1 54 6-50 1 76 5-95-1 48 6-67 4 111-1-51 5 79 5H452l62-5-26-9 15-14-36-3zm70 6 105 2-70 1zm-333 21 141-6-52 5zm349 4 75-5 6 3z"/>
+ <path fill="#d15f40" d="M0 186q129-20 205-2l97 16-191 9L0 238z"/>
+ <g fill="#9c412f">
+  <use xlink:href="#palm" transform="translate(766 112) scale(-.8 .9)"/>
+  <use xlink:href="#palm" transform="translate(728 147) scale(.5)"/>
+  <path d="M628 240q31-21 109-42 22-19 54-15 24-20 69-12v69z"/>
+ </g>
+ <g fill="#75342b">
+  <use xlink:href="#palm" transform="translate(831 54) rotate(-8) scale(-1.38 1.48)"/>
+  <use xlink:href="#palm" transform="translate(802 122) scale(.87)"/>
+  <path d="M647 240q32-11 60-14-17-15-19-32 18 7 24 21-4-17 2-26l8 25 12-19 5 17 36-9q-2-13-18-24 22 1 33 21-5-26 2-37 13 9 16 26l26-13 26-2v66Z"/>
+ </g>
+ <!-- A dhow on the creek -->
+ <path fill="#8d382b" d="M346 199l10 11h50l14-12-13 4h-8v-7h-20v7h-20zm37 1-2-33h-1l1 33z"/>
+ <path fill="#fff2cf" d="M378 170l-19 27h19zm6 4 2 19h16z"/>
+ <path fill="#cc5d3b" d="M350 214h55l-22 3 10 3-27-2 10-3z"/>
+ <path fill="url(#fade)" d="M0 0h860v240H0z"/>
+</svg>
